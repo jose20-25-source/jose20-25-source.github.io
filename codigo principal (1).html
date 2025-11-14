@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PROYECTO RECIPLUS</title>
+    <link rel="icon" href="ICONO.png" type="image/x-icon">
+<body style="background-color:#8CDD3E;">
+</body>
+    <style>
+        body {
+            font-family: frankruehl;
+            background-color: #f5f5f5;
+            margin: 20px;
+        }
+        h1 {
+            color: #ef1616;
+        }
+        p {
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <br>
+    <center><h1>RECIPLUS</h1></center>
+    <center><img src="banner-2.png" width="1200" height="400">
+    <center><p>Programación en Diseño WEB </p></center>
+    <style>
+        body {
+            font-family: frankruehl; 
+            background-color: #f5f5f5;
+            margin: 0;
+            padding: 0;
+        }
+        .menu {
+            background-color: #000000; /* Morado claro */
+            padding: 10px;
+            text-align: center;
+        }
+        .menu ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        .menu ul li {
+            display: inline;
+            margin: 0 35px;
+        }
+        .menu ul li a {
+            text-decoration: none;
+            color: #FFFFFF; /* Color del texto */
+            font-weight: bold;
+        }
+        .menu ul li a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="menu">
+        <ul>
+            <li><a href="home.html">INICIO</a></li>
+            <li><a href="Asignatura.html">RECIPLUS</a></li>
+            <li><a href="Contenido.html">IMAGEN CORPORATIVA</a></li>
+            <li><a href="Bibliografia.html">CONTENIDOS</a></li>
+            <li><a href="docente.html">CONTACTANOS</a></li>
+        </ul>
+    </div>
+    <br>
+    <br>
+<style> 
+    .slideshow-container {
+        
+        max-width: 65%;
+        position: relative;
+        margin: auto;
+    }
+
+    .slides {
+        
+        display: none;
+        width: 65%;
+    }
+
+    /* Animación para cambiar cada 3 segundos */
+    .active {
+        display: block;
+    }
+
+</style> 
+<body>
+
+<div class="slideshow-container"> 
+    <img src="imagen 1.jpg" class="slides active" alt="Imagen 1">
+    <img src="imagen 2.jpg" class="slides" alt="Imagen 2">
+    <img src="imagen 3.jpg" class="slides" alt="Imagen 3">
+</div>
+
+<script>
+    let slideIndex = 0;
+    const slides = document.getElementsByClassName("slides");
+
+    function showSlides() {
+        for (let i = 0; i < slides.length; i++) {
+            slides[i].style.display = "none";
+        }
+        slideIndex++;
+        if (slideIndex > slides.length) {
+            slideIndex = 1;
+        }
+        slides[slideIndex - 1].style.display = "block";
+        setTimeout(showSlides, 3000); // Cambia la imagen cada 3 segundos
+    }
+
+    showSlides();
+</script>  
+
+            <br>
+            <br>
+    <p>Conoce más de nosotros... ¡Visita nuestras Redes Sociales!</p>
+
+    <footer>
+<div>
+        <div class="footer-content">
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/?locale=es_LA"><img src="facebook.png" width="50" height="50"><alt="Facebook"></a>
+                    <a href="https://www.google.com/?hl=es"><img src="x.png" width="50" height="50"><alt="X"></a>
+                    <a href="https://www.youtube.com/"><img src="youtube.png" width="50" height="50"><alt="Youtube"></a>
+                    <a href="https://identity.flickr.com/login?redir=https%3A%2F%2Fwww.google.com%2F"><img src="flickr.png" width="50" height="50"><alt="flickr"></a>
+                </div>
+                <br>
+                <br>
+                <p>&copy; 2024 Mi Pagina WEB - Sitio Web. Todos los derechos reservados. | <a href="https://www.mintic.gov.co/portal/inicio/Secciones-auxiliares/Politicas/2627:Politicas-de-Privacidad-y-Condiciones-de-Uso">Política de Privacidad</a> | <a href="https://www.sic.gov.co/politica-privacidad">Términos y Condiciones</a></p>
+        </div>
+    </footer>
+<div>
+   </body>
+</html>
